@@ -1,0 +1,8 @@
+.venv/
+.cache/
+__pycache__/
+.ipynb_checkpoints/
+models/
+runs/
+data.local.yaml
+*.cache

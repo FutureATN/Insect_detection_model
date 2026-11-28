@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['Chlumetia transversa', 'Deporaus marginatus Pascoe', 'Green-weevil', 'Oriental-fruit-fly', 'Thrips', 'rice_leaf_hopper']
+
+roboflow:
+  workspace: fergill
+  project: mango-pest-detector-7duue
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/fergill/mango-pest-detector-7duue/dataset/2

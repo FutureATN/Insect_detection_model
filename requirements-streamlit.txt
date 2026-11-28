@@ -1,0 +1,2 @@
+-r requirements-yolov12.txt
+streamlit==1.67.0

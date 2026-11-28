@@ -1,0 +1,7 @@
+# Install CUDA PyTorch first, using the command in README.md.
+ultralytics==8.4.214
+pandas>=2,<4
+matplotlib>=3.8,<4
+PyYAML>=6,<7
+ipykernel>=6,<8
+nbformat>=5.9,<6
